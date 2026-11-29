@@ -81,6 +81,10 @@ Escreva cada fala do comentarista já com o **mecanismo** anotado e **não repit
 - **Hesitação fingida dá leveza à crueldade:** "eu acho que", "eu não sei", "sei lá", "tipo", "né", "pois é". Use com moderação, de 1 a 2 por bloco.
 - **Defina 3 a 4 palavras-assinatura da personagem**, usadas em todo vídeo (como "diferenciado", "suspeito", "do nada"), e **1 bordão de entrada + 1 bordão de saída**. Nunca copie os de outro criador.
 - **Frase curta + curta + longa que desanda + corte.**
+- **Dialogue com o clipe, não narre o clipe.** A fala real do vídeo entra no roteiro (`[CLIPE: "…"]`) e o comentarista responde à frase que acabou de ser dita. Se a fala do comentarista só resume o que o clipe mostra ("Essa mulher levou o bebê ao médico…"), virou apresentação de trabalho de escola: corte ou troque por reação.
+- **Ache o detalhe e destrua o detalhe.** A piada não está no resumo do caso, está num pormenor ("gastou uma fortuna em celular mas não comprou um microfone").
+- **Fluxo por associação, não lista.** Ligue um caso ao outro por uma ideia ("e se boneca virou gente… gente virou bicho"), nunca por "agora o próximo".
+- **Desvio sobre si mesmo**, de preferência se diminuindo ("eu não tenho plano de saúde e a boneca tem UTI"). Isso humaniza.
 - **Para voz sintética (TTS):** a pontuação é a direção (ver `narracao-natural`). Interjeição escrita no lugar de suspiro ("Eita!", "Quê?!"). MAIÚSCULA só na palavra da virada.
 
 ## 5. Roteiro com marcações de edição (formato de entrega)
