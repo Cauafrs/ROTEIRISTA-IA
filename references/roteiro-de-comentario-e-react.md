@@ -79,7 +79,7 @@ Escreva cada fala do comentarista já com o **mecanismo** anotado e **não repit
 ## 4. Voz do comentarista (como escrever a fala)
 - **1ª pessoa e opinião.** O "eu" domina, e o "você" fala com o público.
 - **Hesitação fingida dá leveza à crueldade:** "eu acho que", "eu não sei", "sei lá", "tipo", "né", "pois é". Use com moderação, de 1 a 2 por bloco.
-- **Defina 3 a 4 palavras-assinatura da personagem**, usadas em todo vídeo (como "diferenciado", "suspeito", "do nada"), e **1 bordão de entrada + 1 bordão de saída**. Nunca copie os de outro criador.
+- **Defina 3 a 4 palavras-assinatura da personagem**, usadas em todo vídeo (como "diferenciado", "suspeito", "do nada"), e **1 bordão de entrada**. A saída NÃO é bordão fixo: escreva uma despedida nova em cada vídeo, de preferência um callback de uma piada do próprio vídeo (frase fixa de saída cansa rápido). Nunca copie os de outro criador.
 - **Frase curta + curta + longa que desanda + corte.**
 - **Dialogue com o clipe, não narre o clipe.** A fala real do vídeo entra no roteiro (`[CLIPE: "…"]`) e o comentarista responde à frase que acabou de ser dita. Se a fala do comentarista só resume o que o clipe mostra ("Essa mulher levou o bebê ao médico…"), virou apresentação de trabalho de escola: corte ou troque por reação.
 - **Ache o detalhe e destrua o detalhe.** A piada não está no resumo do caso, está num pormenor ("gastou uma fortuna em celular mas não comprou um microfone").
@@ -130,7 +130,7 @@ PERSONAGEM (nojo): "Eu senti meu estômago dar ré." [M13]
 - [ ] Nenhuma fala narra a imagem ou explica a piada?
 - [ ] Há uma pergunta ao público a cada ~15 s?
 - [ ] Há pelo menos 1 callback e 1 série com variação?
-- [ ] O final acaba no ápice, com bordão de saída, sem pedir like?
+- [ ] O final acaba no ápice, com despedida nova (callback do vídeo, diferente da do vídeo anterior), sem pedir like?
 - [ ] A densidade (palavras/min) está no alvo?
 - [ ] O conteúdo serve ao público do canal (idade, plataforma)?
 

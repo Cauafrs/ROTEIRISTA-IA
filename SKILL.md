@@ -290,7 +290,7 @@ O motor não é personagem com objetivo: é a **voz do comentarista** e a **esca
 - falsa regra do canal e elogio falso para apresentar o tema;
 - casos em escada com pontes de escalada;
 - cada fala com um mecanismo de piada (sem repetir o mesmo seguido e sem narrar a imagem);
-- fim no ápice com bordão de saída.
+- fim no ápice com uma despedida NOVA a cada vídeo, que retoma uma piada do próprio vídeo (callback). Nunca a mesma frase fixa de saída em todos os vídeos: o público percebe e fica repetitivo.
 
 Entregue o roteiro **com as marcações de edição** (pose, meme, objeto literal, palavra amarela, efeito sonoro) e confira a densidade de fala e o checklist do módulo. Mantenha a originalidade: estude mecanismos de criadores do gênero, nunca copie falas, piadas ou bordões.
 
