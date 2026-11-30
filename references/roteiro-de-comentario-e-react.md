@@ -87,6 +87,17 @@ Escreva cada fala do comentarista já com o **mecanismo** anotado e **não repit
 - **Desvio sobre si mesmo**, de preferência se diminuindo ("eu não tenho plano de saúde e a boneca tem UTI"). Isso humaniza.
 - **Para voz sintética (TTS):** a pontuação é a direção (ver `narracao-natural`). Interjeição escrita no lugar de suspiro ("Eita!", "Quê?!"). MAIÚSCULA só na palavra da virada.
 
+### Variante: vídeo de SHITPOST (memes/prints/vídeos sem sentido)
+O shitpost é humor de qualidade propositalmente ruim e sem lógica: a graça é NÃO seguir um formato previsível (diferente do meme, que se repete). Como o comentarista narra:
+1. Abertura que já é piada (se rebaixando ou com "eu vi isso e fiquei sem reação, se liga").
+2. Apresenta o post e **lê o texto atuando** como o autor.
+3. **Inventa a biografia de quem postou**: a piada mais forte costuma estar aí.
+4. Indignação com pergunta ("por que, velho?") e uma explicação literal e absurda do sentido.
+5. Hipérbole que escala até o absurdo.
+6. **Falso lado positivo** para fechar o caso ("mas tem seus pontos positivos… só vi vantagens").
+7. Emenda no próximo caso por associação da última palavra ("por falar em…").
+Cuidado: muito conteúdo ofensivo se esconde atrás do "é só shitpost / é ironia". Escolha posts absurdos, não posts que humilham alguém.
+
 ## 5. Roteiro com marcações de edição (formato de entrega)
 No gênero, o roteiro é **também** a decupagem. Entregue em tabela ou em linhas marcadas:
 ```
