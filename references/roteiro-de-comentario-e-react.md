@@ -142,3 +142,8 @@ PERSONAGEM (nojo): "Eu senti meu estômago dar ré." [M13]
 5. Meça com `ferramentas/edicao_metricas.py <pasta>`. Ele mede cortes/min e plano mediano e gera folhas de 1 quadro/s.
 6. Leia **as aberturas de todos**, **os finais de todos** e **3 roteiros completos** (os mais vistos). Compare os mais vistos com os menos vistos.
 7. Registre os mecanismos, não as falas. Anote em `aprendizados.md`.
+
+## Nenhum recurso vira tique
+- Repetir a palavra absurda em caixa alta ("Quê? QUÊ?"), a ponte "e falando em...", o desvio pessoal em todo caso ou o mesmo bordão: se aparece em todo vídeo, o público sente fórmula e o roteiro soa forçado.
+- Prefira ironia natural: observação seca, eufemismo com cara séria, elogio falso curto, exagero de uma linha. O desvio pessoal entra no máximo 1 vez por vídeo, e o corte seco também liga os casos.
+- Teste: leia em voz alta. Se soar como roteiro, reescreva como fala de gente.
